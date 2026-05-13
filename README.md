@@ -1,2 +1,2 @@
-# centralized-warehouse-system
-Centralized Warehouse Management System
+# Centralised Warehouse Management System
+
